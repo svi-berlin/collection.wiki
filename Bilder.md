@@ -66,3 +66,24 @@ Viel Spass mit den Bildern!
 ***
 
 ![](https://github.com/svi-berlin/collection/blob/master/2016-berlin/020_29.jpg)
+***
+
+![](https://github.com/svi-berlin/collection/blob/master/2016-berlin/021_28.jpg)
+***
+
+![](https://github.com/svi-berlin/collection/blob/master/2016-berlin/022_27.jpg)
+***
+
+![](https://github.com/svi-berlin/collection/blob/master/2016-berlin/023_36.jpg)
+***
+
+![](https://github.com/svi-berlin/collection/blob/master/2016-berlin/024_35.jpg)
+***
+
+![](https://github.com/svi-berlin/collection/blob/master/2016-berlin/025_34.jpg)
+***
+
+![](https://github.com/svi-berlin/collection/blob/master/2016-berlin/026_33.jpg)
+***
+
+![](https://github.com/svi-berlin/collection/blob/master/2016-berlin/027_32.jpg)
